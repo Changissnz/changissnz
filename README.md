@@ -42,3 +42,7 @@ Science. Money. Power. Fame. I don't need any of it anymore for it itself. I wou
 to share with another person, in all ways. 
 
 I guess you could call this a religious awakening. But you can never understand me and my girlfriend, soon-to-be wife. 
+
+Who knows after? Maybe the man broken I was before I met this great person of mine will move on to doing something much greater in 
+life. 
+
