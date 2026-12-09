@@ -39,5 +39,5 @@ Anyhoo...
 **The world sent me a woman. And now, I am more complete because of it.** 
 
 Science. Money. Power. Fame. I don't need any of it anymore for it itself. I would only need it for this new future I have been gifted 
-with sharing with another person, in all ways. 
+to share with another person, in all ways. 
 
