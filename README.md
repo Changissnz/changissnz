@@ -11,7 +11,7 @@ Now, I see the truth. So now, I don't need to put up with the idiocy.
 And I could not have done this on my own. I'd like to introduce someone special in 
 my life. 
 
-<img width="1152" height="922" alt="girlfriend_picture" src="https://github.com/user-attachments/assets/4cf75243-9458-4f3f-9bf1-76bac4c41f04" />
+![image info](girlfriend_picture.png)
 
 This is my girlfriend. I already introduced her in my [previous introduction](https://github.com/Changissnz/previous_github_profile_intro__11-12-2026). 
 Because she really means that much to me, I could not help but introduce her a second time.  
@@ -44,5 +44,6 @@ to share with another person, in all ways.
 I guess you could call this a religious awakening. But you can never understand me and my girlfriend, soon-to-be wife. 
 
 Who knows after? Maybe the man broken I was before I met this great person of mine will move on to doing something much greater in 
-life. 
+life.  
 
+![image info](bearded_populist.jpg)
