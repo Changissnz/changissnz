@@ -27,6 +27,7 @@ denomination nor was I admittedly ever complete without this fantastic person by
 I have to admit. I was starting to really go over the edge until I met this **beautiful blonde woman, my girlfriend**. A few things. I was 
 not liking to have to live in the place that I am. A lot of bull s*** being parroted. My internet business completely failed. Millions 
 of dollars destroyed. Millions. I'm talking seven-figures here. That's a lot! 
+**And it wasn't Chinese Southeast Chinese Asian Triad money either. I'm talking hard United States Dollars, convertable to and from BTC.**
 
 **The world saw my pain. It saw my suffering. It acknowledged the tears always flowing down my eyes.** 
 
