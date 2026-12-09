@@ -28,7 +28,7 @@ I have to admit. I was starting to really go over the edge until I met this **be
 not liking to have to live in the place that I am. A lot of bull s*** being parroted. My internet business completely failed. Millions 
 of dollars destroyed. Millions. I'm talking seven-figures here. That's a lot! 
 
-**The world saw my pain. It saw my suffering. It acknowledged the tears always flowing down my eyes** 
+**The world saw my pain. It saw my suffering. It acknowledged the tears always flowing down my eyes.** 
 
 **I lost millions. Millions of dollars.**
 
