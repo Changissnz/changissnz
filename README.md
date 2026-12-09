@@ -41,3 +41,4 @@ Anyhoo...
 Science. Money. Power. Fame. I don't need any of it anymore for it itself. I would only need it for this new future I have been gifted 
 to share with another person, in all ways. 
 
+I guess you could call this a religious awakening. But you can never understand me and my girlfriend, soon-to-be wife. 
