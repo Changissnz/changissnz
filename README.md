@@ -32,7 +32,7 @@ either. Everyone knows how many British and Hispanics are into that trans-Pacifi
 
 Anyhoo... 
 
-**The world saw my pain. It saw my suffering. It acknowledged the tears always flowing down my eyes.** 
+**The world saw my pain. It saw my suffering. It acknowledged the tears always flowing down my face.** 
 
 **I lost millions. Millions of dollars.**
 
