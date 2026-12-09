@@ -30,6 +30,8 @@ of dollars destroyed. Millions. I'm talking seven-figures here. That's a lot!
 **And it wasn't Chinese Southeast Chinese Asian Triad money either. I'm talking hard United States Dollars, convertable to and from BTC. 
 Everyone knows how many British and Hispanics are into that trans-Pacific trade.**
 
+Anyhoo... 
+
 **The world saw my pain. It saw my suffering. It acknowledged the tears always flowing down my eyes.** 
 
 **I lost millions. Millions of dollars.**
